@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LockFlow.Abstractions/LockFlow.Abstractions.csproj" />
+    <Project Path="src/LockFlow.Core/LockFlow.Core.csproj" />
+    <Project Path="src/LockFlow.SqlServer/LockFlow.SqlServer.csproj" />
+    <Project Path="src/LockFlow.Hosting/LockFlow.Hosting.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LockFlow.UnitTests/LockFlow.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/LockFlow.Sample/LockFlow.Sample.csproj" />
+  </Folder>
+</Solution>

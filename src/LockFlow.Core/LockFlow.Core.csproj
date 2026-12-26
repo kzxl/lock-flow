@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0;net9.0</TargetFrameworks>
+    <PackageId>LockFlow.Core</PackageId>
+    <Description>In-memory distributed locks, sequence templates, leader election runner, and OpenTelemetry diagnostics for LockFlow.</Description>
+    <PackageTags>lock;distributed-lock;leader-election;sequence;telemetry;dotnet</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LockFlow.Abstractions\LockFlow.Abstractions.csproj" />
+  </ItemGroup>
+</Project>

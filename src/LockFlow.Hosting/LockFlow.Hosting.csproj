@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net9.0</TargetFrameworks>
+    <PackageId>LockFlow.Hosting</PackageId>
+    <Description>Generic Host dependency injection, leader election hosted service, and health checks for LockFlow.</Description>
+    <PackageTags>lock;hosting;leader-election;health-check;di;dotnet</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LockFlow.Abstractions\LockFlow.Abstractions.csproj" />
+    <ProjectReference Include="..\LockFlow.Core\LockFlow.Core.csproj" />
+    <ProjectReference Include="..\LockFlow.SqlServer\LockFlow.SqlServer.csproj" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
+    <PackageReference Include="Microsoft.Extensions.Options" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+[Bb]in/
+[Oo]bj/
+artifacts/
+.vs/
+*.user
+*.suo
+TestResults/
+.DS_Store
+Thumbs.db

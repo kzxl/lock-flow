@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\LockFlow.Abstractions\LockFlow.Abstractions.csproj" />
+    <ProjectReference Include="..\..\src\LockFlow.Core\LockFlow.Core.csproj" />
+    <ProjectReference Include="..\..\src\LockFlow.SqlServer\LockFlow.SqlServer.csproj" />
+    <ProjectReference Include="..\..\src\LockFlow.Hosting\LockFlow.Hosting.csproj" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <PackageReference Include="coverlet.collector" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+</Project>

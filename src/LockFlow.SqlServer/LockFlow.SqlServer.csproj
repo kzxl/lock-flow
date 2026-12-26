@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>netstandard2.0;net8.0;net9.0</TargetFrameworks>
+    <PackageId>LockFlow.SqlServer</PackageId>
+    <Description>SQL Server 2012+ sp_getapplock, lease-table fencing locks, and atomic sequence generator using Dapper.</Description>
+    <PackageTags>lock;sqlserver;sp_getapplock;fencing-token;sequence;dapper;dotnet</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\LockFlow.Abstractions\LockFlow.Abstractions.csproj" />
+    <ProjectReference Include="..\LockFlow.Core\LockFlow.Core.csproj" />
+    <PackageReference Include="Dapper" />
+    <PackageReference Include="Microsoft.Data.SqlClient" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="LockFlow.UnitTests" />
+  </ItemGroup>
+</Project>
